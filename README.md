@@ -65,7 +65,6 @@ I build websites, edit videos, run social media ads and design clean UX/UI — h
 |---|---|
 | **NOVA AGENCY** — the agency's website (English + Arabic) | [novadz.space](https://novadz.space) |
 | **FOWZ (فوز)** — my own platform and main project | [fowz.alwaysdata.net](https://fowz.alwaysdata.net/landing) |
-| **BAC MASTER DZ** | [bac.novadz.space](https://bac.novadz.space) |
 
 **Selected work:** Yassir (event supervisor) · abayaty.tn (e-commerce website and UX/UI) · My Home (social media advertising and marketing)
 
